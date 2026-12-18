@@ -1,6 +1,6 @@
 {
   "name": "ielts-band",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "IELTS band score utilities: overall band with the official .25/.75 rounding, Listening/Reading raw score to band (Academic and General), next-band targets, Writing word count check. Zero dependencies.",
   "main": "index.js",
   "types": "index.d.ts",
@@ -29,7 +29,12 @@
     "word count",
     "english test",
     "ielts-score",
-    "japanese"
+    "japanese",
+    "ielts band calculator",
+    "ielts score calculator",
+    "band score calculator",
+    "ielts overall band",
+    "ielts rounding"
   ],
   "homepage": "https://qordjr2037-ctrl.github.io/ja-ielts-score-tools/",
   "repository": {
