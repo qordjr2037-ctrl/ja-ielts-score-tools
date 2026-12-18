@@ -1,0 +1,11 @@
+export type Band = number;
+export type Scores = [Band, Band, Band, Band] | { listening: Band; reading: Band; writing: Band; speaking: Band };
+export type Section = 'listening' | 'academic' | 'general' | 'l' | 'a' | 'g' | 'gt';
+export function overall(scores: Scores): Band;
+export function mean(scores: Scores): number;
+export function nextOverall(scores: Scores): { overall: Band; target: Band | null; options: { skill: string; from: Band; to: Band }[] };
+export function rawToBand(correct: number, section: Section): { correct: number; band: Band; next: { band: Band; need: number } | null };
+export function table(section: Section): [number, Band][];
+export function countWords(text: string): number;
+export function checkWriting(text: string, task: 1 | 2): { task: 1 | 2; words: number; min: number; short: number; ok: boolean; paragraphs: number };
+export const TABLES: Record<'listening' | 'academic' | 'general', [number, Band][]>;

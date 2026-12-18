@@ -1,0 +1,47 @@
+{
+  "name": "ielts-band",
+  "version": "0.1.0",
+  "description": "IELTS band score utilities: overall band with the official .25/.75 rounding, Listening/Reading raw score to band (Academic and General), next-band targets, Writing word count check. Zero dependencies.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "ielts-band": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "keywords": [
+    "ielts",
+    "band score",
+    "ielts calculator",
+    "overall band",
+    "raw score",
+    "listening",
+    "reading",
+    "writing",
+    "word count",
+    "english test",
+    "ielts-score",
+    "japanese"
+  ],
+  "homepage": "https://qordjr2037-ctrl.github.io/ja-ielts-score-tools/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qordjr2037-ctrl/ja-ielts-score-tools.git",
+    "directory": "npm"
+  },
+  "bugs": {
+    "url": "https://github.com/qordjr2037-ctrl/ja-ielts-score-tools/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
